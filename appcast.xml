@@ -3,14 +3,14 @@
     <channel>
         <title>轻量工作台</title>
         <item>
-            <title>1.1.8</title>
-            <pubDate>Wed, 02 Dec 2026 23:10:16 +0800</pubDate>
+            <title>1.1.9</title>
+            <pubDate>Tue, 08 Dec 2026 10:40:56 +0800</pubDate>
             <link>https://github.com/qlmac/QuickLightWorkspace</link>
-            <sparkle:version>118</sparkle:version>
-            <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+            <sparkle:version>119</sparkle:version>
+            <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://github.com/qlmac/QuickLightWorkspace/releases/download/v1.1.8-118/QuickLightWorkspace-1.1.8-118-Universal.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/qlmac/QuickLightWorkspace/releases/download/v1.1.8-118/QuickLightWorkspace-1.1.8-118-Universal.zip" length="63684677" type="application/octet-stream" sparkle:edSignature="iT7q5V1fF0oBoC04UsnZtArBzZeWu9u1FHhg2LZ+S2HBp3zkIyIamYyJPpdtITJiS/wI+Ac2YHi9JiiyCwPICw=="/>
+            <sparkle:releaseNotesLink>https://github.com/qlmac/QuickLightWorkspace/releases/download/v1.1.9-119/QuickLightWorkspace-1.1.9-119-Universal.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/qlmac/QuickLightWorkspace/releases/download/v1.1.9-119/QuickLightWorkspace-1.1.9-119-Universal.zip" length="63919009" type="application/octet-stream" sparkle:edSignature="Uq8RAdJeHCWl9IxM5zQyhhjA5GFbHdtoZSbBlkONzY+fEYNTtR4Oqp2xfXocC4k51m7MWJIT+XqM4119U1LWBw=="/>
         </item>
     </channel>
 </rss>
